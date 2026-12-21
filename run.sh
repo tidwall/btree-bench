@@ -30,6 +30,7 @@ run() {
     tidwall_btree/run.sh
     tidwall_btree_v1/run.sh
     google_btree/run.sh
+    dronnix_bwarr/run.sh
     rust_btree/run.sh
     tidwall_bgen/run.sh
     frozenca_btree/run.sh
